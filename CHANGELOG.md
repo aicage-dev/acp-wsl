@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.8] - 2026-12-17
+
+### Added
+
+- ACP v1 path translation for session options workspace directories.
+
+### Changed
+
+- Updated supported ACP schemas to v1.39.0 and v2.0.0-beta.8.
+
 ## [1.0.7] - 2026-12-17
 
 ### Changed

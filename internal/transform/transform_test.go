@@ -32,6 +32,12 @@ func TestSessionLifecycleAndListPaths(t *testing.T) {
 			1,
 		},
 		{
+			"v1 options request",
+			`{"jsonrpc":"2.0","id":1,"method":"session/options","params":{"cwd":"C:\\work","additionalDirectories":["D:\\lib"]}}`,
+			`{"jsonrpc":"2.0","id":1,"method":"session/options","params":{"cwd":"/mnt/c/work","additionalDirectories":["/mnt/d/lib"]}}`,
+			1,
+		},
+		{
 			"v2 resume",
 			`{"jsonrpc":"2.0","id":1,"method":"session/resume","params":{"sessionId":"session","cwd":"C:\\work","additionalDirectories":["D:\\lib"]}}`,
 			`{"jsonrpc":"2.0","id":1,"method":"session/resume","params":{"sessionId":"session","cwd":"/mnt/c/work","additionalDirectories":["/mnt/d/lib"]}}`,
