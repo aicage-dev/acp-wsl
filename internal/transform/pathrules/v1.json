@@ -28,6 +28,14 @@
       ]
     },
     {
+      "method": "session/options",
+      "payload": "params",
+      "selectors": [
+        "cwd",
+        "additionalDirectories[]"
+      ]
+    },
+    {
       "method": "session/list",
       "payload": "params",
       "selectors": [

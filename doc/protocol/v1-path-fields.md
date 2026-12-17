@@ -15,6 +15,7 @@ It defines the schema-specific mappings. Other payload values are inspected by t
 | `session/resume`                                | `params.cwd`, `params.additionalDirectories[]`                                    |
 | `session/new`, `session/load`, `session/resume` | `params.mcpServers[]` stdio-server `command`                                      |
 | `session/list`                                  | `params.cwd`                                                                      |
+| `session/options`                               | `params.cwd`, `params.additionalDirectories[]`                                    |
 | `session/prompt`                                | `params.prompt[]` resource and image `uri` fields when they use the `file` scheme |
 <!-- markdownlint-enable line-length -->
 
