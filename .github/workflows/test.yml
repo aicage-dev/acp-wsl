@@ -50,7 +50,7 @@ jobs:
         id: revive
         continue-on-error: true
         env:
-          REVIVE_VERSION: v1.17.1 # renovate: datasource=github-releases depName=mgechev/revive versioning=semver
+          REVIVE_VERSION: v1.18.0 # renovate: datasource=github-releases depName=mgechev/revive versioning=semver
         run: |
           go install github.com/mgechev/revive@"$REVIVE_VERSION"
           revive -set_exit_status -config .github/linters/revive.toml ./...
